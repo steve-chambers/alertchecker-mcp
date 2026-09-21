@@ -16,7 +16,7 @@ AlertChecker watches the web for you and emails you when a plain-English stateme
 
 | Tool | Description |
 |---|---|
-| `create_alert` | Creates an alert that monitors the web and emails you when a statement becomes true (or false). Accepts a statement, a short title, confidence level, and which outcome to notify on. |
+| `create_alert` | Creates an AlertChecker alert from a yes/no question or natural-language statement. AlertChecker monitors relevant web information and notifies you by email (or optionally push notifications) when the answer becomes yes. |
 
 ## Icon
 
